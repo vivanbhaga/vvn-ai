@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VVN AI | AI Service</title>
+    <meta name="description" content="Explore the intelligent AI Service experience by VVN AI.">
+
+    <link rel="stylesheet" href="css/ai-service.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <a href="index.html" class="logo">
+            VVN <span>AI</span>
+        </a>
+
+        <button class="new-chat" id="newChat">
+            <span>＋</span> NEW CHAT
+        </button>
+
+        <div class="sidebar-heading">YOUR AI SPACE</div>
+
+        <nav class="side-nav">
+            <a href="#chatArea" class="nav-item nav-ai">
+                <span class="nav-icon">✦</span>
+                <span>AI Conversation</span>
+            </a>
+
+            <a href="#chatArea" class="nav-item nav-education">
+                <span class="nav-icon">🎓</span>
+                <span>Education</span>
+            </a>
+
+            <a href="#chatArea" class="nav-item nav-knowledge">
+                <span class="nav-icon">💡</span>
+                <span>Knowledge</span>
+            </a>
+
+            <a href="#chatArea" class="nav-item nav-productivity">
+                <span class="nav-icon">⚡</span>
+                <span>Productivity</span>
+            </a>
+
+            <a href="#chatArea" class="nav-item nav-research">
+                <span class="nav-icon">🔬</span>
+                <span>Research</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="index.html" class="back-home">
+                <span>←</span> BACK TO HOME
+            </a>
+
+            <div class="sidebar-version">VVN AI EXPERIENCE</div>
+        </div>
+
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <div class="topbar-title">
+
+                <button type="button" id="faceModeButton"
+                        class="face-mode-button"
+                        aria-controls="faceModePanel"
+                        aria-expanded="false">
+                    <span>◉</span> FACE MODE
+                </button>
+
+                <p>WELCOME TO YOUR INTELLIGENT SPACE</p>
+                <h1>AI <span>SERVICE</span></h1>
+
+            </div>
+
+            <div class="online-status">
+                <span class="status-dot"></span>
+                <span>VVN AI</span>
+            </div>
+
+        </header>
+
+        <section class="service-layout">
+
+            <div class="robot-panel">
+
+                <div class="robot-top-label">
+                    <span class="live-dot"></span>
+                    YOUR AI COMPANION
+                </div>
+
+                <div id="robot"></div>
+
+                <div class="robot-loading" id="robotLoading">
+                    Preparing your AI companion...
+                </div>
+
+                <div class="robot-caption">
+                    <h2>MEET YOUR AI</h2>
+                    <p>Think. Explore. Create.</p>
+                </div>
+
+                <div class="robot-decoration decoration-one"></div>
+                <div class="robot-decoration decoration-two"></div>
+
+            </div>
+
+            <div class="chat-panel" id="chatArea">
+
+                <div class="chat-top">
+                    <div>
+                        <span class="chat-small-label">INTELLIGENCE REIMAGINED</span>
+                        <h2>AI <span>ASSISTANT</span></h2>
+                    </div>
+
+                    <div class="chat-symbol">✦</div>
+                </div>
+
+                <div class="welcome-content" id="welcome">
+
+                    <div class="welcome-icon">✦</div>
+
+                    <p class="assistant-label">
+                        YOUR INTELLIGENT ASSISTANT
+                    </p>
+
+                    <h3>Hello, <span>Explorer.</span></h3>
+
+                    <p class="welcome-description">
+                        Welcome to VVN AI. Ask questions, discover knowledge,
+                        improve your learning and turn your thoughts into ideas.
+                    </p>
+
+                    <div class="suggestions">
+
+                        <button class="suggestion suggestion-blue">
+                            <span class="suggestion-icon">📘</span>
+                            <span class="suggestion-text">
+                                <strong>Explore Knowledge</strong>
+                                <small>Understand difficult topics</small>
+                            </span>
+                            <span class="suggestion-arrow">↗</span>
+                        </button>
+
+                        <button class="suggestion suggestion-purple">
+                            <span class="suggestion-icon">🎓</span>
+                            <span class="suggestion-text">
+                                <strong>Learning Assistant</strong>
+                                <small>Get help with your studies</small>
+                            </span>
+                            <span class="suggestion-arrow">↗</span>
+                        </button>
+
+                        <button class="suggestion suggestion-pink">
+                            <span class="suggestion-icon">💡</span>
+                            <span class="suggestion-text">
+                                <strong>Creative Ideas</strong>
+                                <small>Explore new possibilities</small>
+                            </span>
+                            <span class="suggestion-arrow">↗</span>
+                        </button>
+
+                        <button class="suggestion suggestion-green">
+                            <span class="suggestion-icon">🚀</span>
+                            <span class="suggestion-text">
+                                <strong>Problem Solver</strong>
+                                <small>Work through challenges</small>
+                            </span>
+                            <span class="suggestion-arrow">↗</span>
+                        </button>
+
+                    </div>
+                </div>
+
+                <div class="messages" id="messages"></div>
+
+                <div class="input-section">
+
+                    <div class="input-box">
+
+                        <textarea
+                            id="messageInput"
+                            placeholder="Ask VVN AI anything..."
+                            rows="1"
+                        ></textarea>
+
+                        <button
+                            id="sendButton"
+                            class="send-button"
+                            aria-label="Send message">
+                            ➤
+                        </button>
+
+                    </div>
+
+                    <p class="input-note">
+                        Your ideas begin with a question.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- FACE MODE CAMERA WINDOW -->
+
+<div class="face-mode-overlay" id="faceModePanel" hidden>
+
+    <section class="face-mode-window" role="dialog"
+             aria-modal="true" aria-labelledby="faceModeTitle">
+
+        <div class="face-mode-header">
+
+            <div>
+                <h2 id="faceModeTitle">VVN AI <span>FACE MODE</span></h2>
+                <p id="cameraStatus">Camera is currently off.</p>
+            </div>
+
+            <button type="button" id="closeFaceMode"
+                    class="close-face-mode"
+                    aria-label="Close Face Mode">✕</button>
+
+        </div>
+
+        <div class="camera-preview">
+
+            <video id="cameraVideo" autoplay muted playsinline></video>
+
+            <div class="camera-placeholder" id="cameraPlaceholder">
+                <span>◉</span>
+                <p>Your camera preview will appear here.</p>
+                <small>Your camera starts only after you allow permission.</small>
+            </div>
+
+            <span class="camera-live-label" id="cameraLiveLabel" hidden>
+                <span></span> CAMERA LIVE
+            </span>
+
+        </div>
+
+        <div class="face-mode-actions">
+
+            <button type="button" id="startCameraButton">
+                ◉ START CAMERA
+            </button>
+
+            <button type="button" id="stopCameraButton" disabled>
+                ■ STOP CAMERA
+            </button>
+
+        </div>
+
+        <p class="camera-privacy-note">
+            Camera video is previewed in your browser. It is not sent to
+            VVN AI for analysis in this version.
+        </p>
+
+    </section>
+
+</div>
+
+<script type="module" src="js/ai-service.js"></script>
+
+</body>
+</html>

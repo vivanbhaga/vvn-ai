@@ -1,0 +1,534 @@
+
+/* ==========================================
+   VVN AI — PREMIUM ELECTRIC BLUE DESIGN
+   YOUR WORLD. YOUR IDEAS. YOUR AI.
+========================================== */
+
+/* GOOGLE FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+
+/* OFFICIAL COLOURS */
+
+:root {
+    --black: #070912;
+    --blue: #129BF1;
+    --panel: #172335;
+    --silver: #D4D8DB;
+
+    --blue-glow: rgba(18,155,241,0.45);
+    --glass: rgba(23,35,53,0.75);
+}
+
+
+/* GLOBAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    font-family: 'Rajdhani', sans-serif;
+    color: var(--silver);
+    background-color: var(--black);
+
+    background-image:
+        linear-gradient(
+            rgba(7,9,18,0.12),
+            rgba(7,9,18,0.35)
+        ),
+        url("../images/vvn-space-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    overflow-x: hidden;
+}
+
+
+/* ==========================================
+   HEADER
+========================================== */
+
+header {
+    min-height: 90px;
+    width: 100%;
+    padding: 0 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(7,9,18,0.78);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid rgba(18,155,241,0.3);
+
+    position: relative;
+    z-index: 100;
+}
+
+
+/* ==========================================
+   VVN AI LOGO
+========================================== */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    cursor: default;
+}
+
+.logo-main {
+    color: var(--silver);
+
+    text-shadow:
+        0 0 10px rgba(212,216,219,0.25);
+
+    transition: 0.3s;
+}
+
+.logo-ai {
+    color: var(--blue);
+
+    text-shadow:
+        0 0 10px var(--blue),
+        0 0 25px var(--blue-glow),
+        0 0 45px rgba(18,155,241,0.3);
+
+    transition: 0.3s;
+}
+
+.logo-dot {
+    color: white;
+    font-size: 38px;
+    margin-left: -6px;
+}
+
+.logo:hover .logo-main {
+    color: white;
+}
+
+.logo:hover .logo-ai {
+    text-shadow:
+        0 0 15px var(--blue),
+        0 0 35px var(--blue);
+}
+
+
+/* ==========================================
+   TOP RIGHT NAVIGATION
+========================================== */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+nav a {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 18px;
+
+    color: var(--silver);
+    text-decoration: none;
+
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    background: rgba(23,35,53,0.75);
+
+    border: 1px solid rgba(18,155,241,0.28);
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: white;
+
+    background: rgba(18,155,241,0.16);
+
+    border-color: var(--blue);
+
+    box-shadow:
+        0 0 12px rgba(18,155,241,0.2),
+        0 0 25px rgba(18,155,241,0.15);
+
+    transform: translateY(-3px);
+}
+
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero {
+    min-height: calc(100vh - 90px);
+
+    padding: 55px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 35px;
+
+    position: relative;
+}
+
+.hero-content {
+    max-width: 650px;
+    position: relative;
+    z-index: 5;
+}
+
+
+/* SMALL INTRO TEXT */
+
+.tag {
+    color: var(--blue);
+
+    font-family: 'Rajdhani', sans-serif;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    letter-spacing: 6px;
+
+    margin-bottom: 28px;
+
+    text-shadow:
+        0 0 12px var(--blue-glow);
+}
+
+
+/* MAIN HEADING */
+
+.hero h1 {
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: clamp(38px,5.2vw,72px);
+
+    line-height: 1.25;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    color: var(--silver);
+
+    margin-bottom: 25px;
+
+    text-shadow:
+        0 0 20px rgba(18,155,241,0.12);
+}
+
+.hero h1 .blue-text {
+    color: var(--blue);
+
+    text-shadow:
+        0 0 10px rgba(18,155,241,0.8),
+        0 0 30px rgba(18,155,241,0.5);
+}
+
+
+/* DESCRIPTION */
+
+.description {
+    max-width: 480px;
+
+    font-family: 'Rajdhani', sans-serif;
+
+    color: var(--silver);
+
+    font-size: 20px;
+    font-weight: 500;
+
+    line-height: 1.7;
+    letter-spacing: 0.5px;
+
+    margin-bottom: 32px;
+}
+
+
+/* ==========================================
+   START BUTTON
+========================================== */
+
+.start-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    padding: 16px 28px;
+
+    color: white;
+    text-decoration: none;
+
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    background: rgba(18,155,241,0.15);
+
+    border: 1px solid var(--blue);
+    border-radius: 5px;
+
+    box-shadow:
+        0 0 15px rgba(18,155,241,0.2);
+
+    transition: all 0.3s ease;
+}
+
+.start-button:hover {
+    background: var(--blue);
+
+    box-shadow:
+        0 0 20px var(--blue),
+        0 0 40px var(--blue-glow);
+
+    transform: translateY(-4px);
+}
+
+.start-button span {
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.start-button:hover span {
+    transform: translateX(5px);
+}
+
+
+/* ==========================================
+   ROBOT PRESENTATION
+========================================== */
+
+.robot-container {
+    width: min(440px,42vw);
+    height: 460px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+.robot-glow {
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    border-radius: 50%;
+
+    background: var(--blue);
+
+    filter: blur(100px);
+
+    opacity: 0.3;
+
+    pointer-events: none;
+}
+
+#robot {
+    width: 100%;
+    height: 100%;
+
+    position: relative;
+    z-index: 2;
+}
+
+.robot-status {
+    position: absolute;
+    bottom: 0;
+
+    color: var(--blue);
+
+    font-family: 'Rajdhani', sans-serif;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 4px;
+
+    text-shadow:
+        0 0 12px var(--blue);
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    padding: 22px;
+
+    text-align: center;
+
+    color: var(--silver);
+
+    background: rgba(7,9,18,0.8);
+
+    border-top: 1px solid rgba(18,155,241,0.25);
+
+    font-family: 'Rajdhani', sans-serif;
+
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+
+/* ==========================================
+   SELECTION EFFECT
+========================================== */
+
+::selection {
+    background: var(--blue);
+    color: white;
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 850px) {
+
+    header {
+        min-height: 85px;
+
+        padding: 18px 4%;
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 7px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .hero {
+        min-height: auto;
+
+        padding: 65px 6%;
+
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .robot-container {
+        width: 100%;
+        max-width: 400px;
+        height: 400px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 11px;
+        padding: 9px;
+        letter-spacing: 0.5px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .tag {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .description {
+        font-size: 18px;
+    }
+
+    .robot-container {
+        height: 340px;
+    }
+
+}
+
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
